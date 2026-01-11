@@ -1,0 +1,30 @@
+{
+  "name": "k8s-deploy-helper",
+  "version": "1.6.2",
+  "description": "CLI tool to build, push and deploy applications to Kubernetes",
+  "type": "module",
+  "bin": {
+    "k8s-deploy": "bin/cli.js"
+  },
+  "scripts": {
+    "dev": "node ./bin/cli.js",
+    "lint": "eslint .",
+    "release": "npm publish"
+  },
+  "keywords": [
+    "kubernetes",
+    "devops",
+    "docker",
+    "ci-cd",
+    "deployment",
+    "helm"
+  ],
+  "author": "Lokesh Shimpi",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^14.0.2",
+    "execa": "^9.6.1",
+    "fs-extra": "^11.3.3",
+    "js-yaml": "^4.1.1"
+  }
+}

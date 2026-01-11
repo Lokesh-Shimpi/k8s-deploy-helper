@@ -1,0 +1,33 @@
+{
+  "appName": "my-app",
+  "namespace": "default",
+
+  "docker": {
+    "image": "lucky/my-app",
+    "tag": "latest",
+    "context": ".",
+    "dockerfile": "Dockerfile"
+  },
+
+  "kubernetes": {
+    "replicas": 2,
+    "containerPort": 3000,
+    "servicePort": 80,
+    "serviceType": "ClusterIP"
+  },
+
+  "resources": {
+    "limits": {
+      "cpu": "500m",
+      "memory": "512Mi"
+    },
+    "requests": {
+      "cpu": "250m",
+      "memory": "256Mi"
+    }
+  },
+
+  "env": {
+    "NODE_ENV": "production"
+  }
+}
